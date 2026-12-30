@@ -1,5 +1,16 @@
 mod ocr;
 
-fn main() {
-    println!("Hello, world!");
+use ocr::Ocr;
+use rmcp::{ServiceExt, transport::stdio};
+use std::env::var;
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    tracing_subscriber::fmt()
+        .with_max_level(tracing::Level::DEBUG)
+        .init();
+    let key = var("MISTRAL_API_KEY")?;
+    let ocr = Ocr::new(&key)?;
+    ocr.serve(stdio()).await?;
+    Ok(())
 }

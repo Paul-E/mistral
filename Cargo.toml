@@ -9,13 +9,18 @@ repository = "git@github.com:Paul-E/mistral.git"
 version = "0.1.0"
 
 [workspace.dependencies]
+anyhow = "1.0.105"
 derive_more = "2.1.0"
 itertools = "0.16.0"
 pretty_assertions = "1.4.1"
+reqwest = "0.13.6"
 rmcp = "3.17.1"
 schemars = "1.2.0"
 serde = "1"
 serde_json = "1.0.157"
+tokio = "1.55.0"
+tracing = "0.1.45"
+tracing-subscriber = "0.3.0"
 url = "2.5.0"
 
 # Workspace deps
