@@ -8,9 +8,11 @@ use std::env::var;
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
     tracing_subscriber::fmt()
         .with_max_level(tracing::Level::DEBUG)
+        .with_writer(std::io::stderr)
         .init();
     let key = var("MISTRAL_API_KEY")?;
     let ocr = Ocr::new(&key)?;
-    ocr.serve(stdio()).await?;
+    let service = ocr.serve(stdio()).await?;
+    service.waiting().await?;
     Ok(())
 }

@@ -49,7 +49,7 @@ pub mod model {
         where
             D: Deserializer<'de>,
         {
-            let model: &str = Deserialize::deserialize(deserializer)?;
+            let model: String = Deserialize::deserialize(deserializer)?;
             let Ok(model) = model.parse();
             Ok(model)
         }
