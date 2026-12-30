@@ -10,7 +10,7 @@ derive_more = { workspace = true, features = ["display", "as_ref"] }
 itertools = { workspace = true }
 serde = { workspace = true, features = ["derive"] }
 url = { workspace = true, features = ["serde"] }
-schemars = { workspace = true }
+schemars = { workspace = true, features = ["url2"] }
 
 [dev-dependencies]
 pretty_assertions = { workspace = true }

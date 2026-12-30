@@ -10,18 +10,20 @@ use serde::ser::SerializeSeq;
 use url::Url;
 use derive_more::{Display};
 use itertools::Itertools;
+use schemars::JsonSchema;
 
 pub mod model {
     use std::borrow::Cow;
     use std::str::FromStr;
     use serde::{Serialize, Deserialize, Deserializer};
     use derive_more::{Display, AsRef};
+    use schemars::JsonSchema;
 
 
     /// The OCR model for requests and responses.
     /// Be careful about using aliases such as [`LATEST`] for comparison
     /// The <https://api.mistral.ai/v1/models> API will have the latest mapping of model id to alias
-    #[derive(Clone, Debug, AsRef, Display, Serialize)]
+    #[derive(Clone, Debug, AsRef, Display, Serialize, JsonSchema)]
     #[as_ref(forward)]
     pub struct OcrModel(Cow<'static, str>);
 
@@ -70,7 +72,7 @@ pub mod model {
     pub const V3X: OcrModel = V3;
 }
 
-#[derive(Debug, Clone, Copy, Serialize)]
+#[derive(Debug, Clone, Copy, Serialize, JsonSchema)]
 #[serde(rename_all = "lowercase")]
 pub enum ImageDetail {
     Low,
@@ -78,14 +80,14 @@ pub enum ImageDetail {
     High,
 }
 
-#[derive(Clone, Debug, Serialize)]
+#[derive(Clone, Debug, Serialize, JsonSchema)]
 pub struct ImageUrl {
     pub url: Url,
     #[serde(skip_serializing_if = "Option::is_none")]
     pub detail: Option<ImageDetail>
 }
 
-#[derive(Debug, Clone, Copy, Serialize)]
+#[derive(Debug, Clone, Copy, Serialize, JsonSchema)]
 #[serde(rename_all = "lowercase")]
 /// Granularity for confidence scores: 'page' (aggregate only), 'word' (per-word scores),
 /// or 'block' (per-block scores). Defaults to None (no confidence scores) to keep response payload small.
@@ -95,7 +97,7 @@ pub enum ConfidenceScoresGranularity {
     Block
 }
 
-#[derive(Clone, Debug, Serialize)]
+#[derive(Clone, Debug, Serialize, JsonSchema)]
 #[serde(tag = "type", rename_all = "snake_case")]
 /// Mistral OCR processes one document per request. Send it in the `document`
 /// field, with the type that matches the input:
@@ -119,7 +121,7 @@ pub enum Document {
     ImageUrl { image_url: ImageUrl },
 }
 
-#[derive(Clone, Debug, Serialize, Deserialize)]
+#[derive(Clone, Debug, Serialize, Deserialize, JsonSchema)]
 #[serde(rename_all = "lowercase")]
 pub enum TableFormat {
     Markdown,
@@ -215,7 +217,7 @@ impl Serialize for Pages {
     }
 }
 
-#[derive(Clone, Debug, Serialize)]
+#[derive(Clone, Debug, Serialize, JsonSchema)]
 pub struct OcrRequest {
     /// Specify the format that the model must output. By default it will use `text`
     #[serde(skip_serializing_if = "Option::is_none")]

@@ -1,7 +1,7 @@
 use serde::Serialize;
-use schemars::Schema;
+use schemars::{Schema, JsonSchema as JsonSchemaDerive};
 
-#[derive(Clone, Debug, Serialize)]
+#[derive(Clone, Debug, Serialize, JsonSchemaDerive)]
 #[serde(rename_all = "snake_case")]
 pub struct JsonSchema {
     #[serde(skip_serializing_if = "Option::is_none")]
@@ -11,7 +11,7 @@ pub struct JsonSchema {
     pub strict: bool
 }
 
-#[derive(Clone, Debug, Serialize)]
+#[derive(Clone, Debug, Serialize, JsonSchemaDerive)]
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum ResponseFormat {
     Text,
