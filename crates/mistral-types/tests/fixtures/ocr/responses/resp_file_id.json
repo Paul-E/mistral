@@ -1,0 +1,61 @@
+{
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# Quarterly Report Q4 2026\n\nThis is a sample document for testing OCR serialization and deserialization.\n\nIt contains a title, paragraphs, a list, a table, and an image with a caption.\n\nThe document intentionally has two pages and headers and footers on both pages.\n\n# Key Findings\n\n- Revenue increased by 12 percent.\n- Customer retention reached 94 percent.\n- Operating costs decreased by 5 percent.\n\n|  Metric | Value  |\n| --- | --- |\n|  Revenue | $1,200,000  |\n|  Profit | $240,000  |\n|  Customers | 1,500  |\n\n![img-0.jpeg](img-0.jpeg)\nFigure 1: Sample geometric illustration.\n\n![img-1.jpeg](img-1.jpeg)\n\n",
+      "images": [
+        {
+          "id": "img-0.jpeg",
+          "top_left_x": 98,
+          "top_left_y": 559,
+          "bottom_right_x": 241,
+          "bottom_right_y": 704,
+          "image_base64": null,
+          "image_annotation": null
+        },
+        {
+          "id": "img-1.jpeg",
+          "top_left_x": 259,
+          "top_left_y": 581,
+          "bottom_right_x": 467,
+          "bottom_right_y": 681,
+          "image_base64": null,
+          "image_annotation": null
+        }
+      ],
+      "tables": [],
+      "hyperlinks": [],
+      "header": "Test Document Header - Page 1",
+      "footer": "Test Document Footer - Page 1",
+      "dimensions": {
+        "dpi": 93,
+        "height": 1023,
+        "width": 791
+      },
+      "confidence_scores": null,
+      "blocks": []
+    },
+    {
+      "index": 1,
+      "markdown": "# Appendix and Notes\n\nThis is the second page of the OCR test fixture.\n\nIt includes a small table and a numbered list.\n\n1. First numbered item.\n2. Second numbered item.\n3. Third numbered item.\n\n|  Item | Status  |\n| --- | --- |\n|  Header extraction | Enabled  |\n|  Footer extraction | Enabled  |\n\n",
+      "images": [],
+      "tables": [],
+      "hyperlinks": [],
+      "header": "Test Document Header - Page 2",
+      "footer": "Test Document Footer - Page 2",
+      "dimensions": {
+        "dpi": 93,
+        "height": 1023,
+        "width": 791
+      },
+      "confidence_scores": null,
+      "blocks": []
+    }
+  ],
+  "model": "mistral-ocr-3",
+  "document_annotation": null,
+  "usage_info": {
+    "pages_processed": 2,
+    "doc_size_bytes": 6555
+  }
+}

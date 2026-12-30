@@ -1,0 +1,21 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+authors = ["Paul Ellenbogen <paul-gh@ellenbogen.net>"]
+edition = "2024"
+repository = "git@github.com:Paul-E/mistral.git"
+version = "0.1.0"
+
+[workspace.dependencies]
+derive_more = "2.1.0"
+itertools = "0.16.0"
+pretty_assertions = "1.4.1"
+schemars = "1.2.0"
+serde = "1"
+serde_json = "1.0.157"
+url = "2.5.0"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }

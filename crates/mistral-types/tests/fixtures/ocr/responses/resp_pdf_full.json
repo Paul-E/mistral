@@ -1,0 +1,894 @@
+{
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "# Quarterly Report Q4 2026\n\nThis is a sample document for testing OCR serialization and deserialization.\n\nIt contains a title, paragraphs, a list, a table, and an image with a caption.\n\nThe document intentionally has two pages and headers and footers on both pages.\n\n## Key Findings\n\n- Revenue increased by 12 percent.\n- Customer retention reached 94 percent.\n- Operating costs decreased by 5 percent.\n\n[tbl-0.html](tbl-0.html)\n\n![img-0.jpeg](img-0.jpeg)\n\n![img-1.jpeg](img-1.jpeg)\n\nFigure 1: Sample geometric illustration.",
+      "images": [
+        {
+          "id": "img-0.jpeg",
+          "top_left_x": 99,
+          "top_left_y": 560,
+          "bottom_right_x": 242,
+          "bottom_right_y": 706,
+          "image_base64": "data:image/jpeg;base64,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",
+          "image_annotation": null
+        },
+        {
+          "id": "img-1.jpeg",
+          "top_left_x": 261,
+          "top_left_y": 584,
+          "bottom_right_x": 468,
+          "bottom_right_y": 682,
+          "image_base64": "data:image/jpeg;base64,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",
+          "image_annotation": null
+        }
+      ],
+      "tables": [
+        {
+          "id": "tbl-0.html",
+          "content": "<table><tr><th>Metric</th><th>Value</th></tr><tr><td>Revenue</td><td>$1,200,000</td></tr><tr><td>Profit</td><td>$240,000</td></tr><tr><td>Customers</td><td>1,500</td></tr></table>",
+          "format": "html",
+          "word_confidence_scores": [
+            {
+              "text": "Metric",
+              "confidence": 0.9971659063007544,
+              "start_index": 15
+            },
+            {
+              "text": "Value",
+              "confidence": 0.9971659063007544,
+              "start_index": 30
+            },
+            {
+              "text": "Revenue",
+              "confidence": 0.9971659063007544,
+              "start_index": 53
+            },
+            {
+              "text": "$1,200,000",
+              "confidence": 0.9971659063007544,
+              "start_index": 69
+            },
+            {
+              "text": "Profit",
+              "confidence": 0.9971659063007544,
+              "start_index": 97
+            },
+            {
+              "text": "$240,000",
+              "confidence": 0.9971659063007544,
+              "start_index": 112
+            },
+            {
+              "text": "Customers",
+              "confidence": 0.9971659063007544,
+              "start_index": 138
+            },
+            {
+              "text": "1,500",
+              "confidence": 0.9971659063007544,
+              "start_index": 156
+            }
+          ]
+        }
+      ],
+      "hyperlinks": [],
+      "header": "Test Document Header - Page 1",
+      "footer": "Test Document Footer - Page 1",
+      "dimensions": {
+        "dpi": 93,
+        "height": 1023,
+        "width": 791
+      },
+      "confidence_scores": {
+        "word_confidence_scores": [
+          {
+            "text": "#",
+            "confidence": 0.9525714436314594,
+            "start_index": 0
+          },
+          {
+            "text": " Quarterly",
+            "confidence": 0.9999940395710211,
+            "start_index": 1
+          },
+          {
+            "text": " Report",
+            "confidence": 0.9999992847447459,
+            "start_index": 11
+          },
+          {
+            "text": " Q4",
+            "confidence": 0.999992013056792,
+            "start_index": 18
+          },
+          {
+            "text": " 2026",
+            "confidence": 0.9999941349490755,
+            "start_index": 21
+          },
+          {
+            "text": "This",
+            "confidence": 0.9999963045256735,
+            "start_index": 28
+          },
+          {
+            "text": " is",
+            "confidence": 0.9999997615814777,
+            "start_index": 32
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999998807907247,
+            "start_index": 35
+          },
+          {
+            "text": " sample",
+            "confidence": 0.9999979734461775,
+            "start_index": 37
+          },
+          {
+            "text": " document",
+            "confidence": 0.9999991655356624,
+            "start_index": 44
+          },
+          {
+            "text": " for",
+            "confidence": 0.9999994039539004,
+            "start_index": 53
+          },
+          {
+            "text": " testing",
+            "confidence": 0.9999928474936721,
+            "start_index": 57
+          },
+          {
+            "text": " OCR",
+            "confidence": 0.9999654305001977,
+            "start_index": 65
+          },
+          {
+            "text": " serialization",
+            "confidence": 0.9997654511467199,
+            "start_index": 69
+          },
+          {
+            "text": " and",
+            "confidence": 1.0,
+            "start_index": 83
+          },
+          {
+            "text": " deserialization.",
+            "confidence": 0.9996242895272573,
+            "start_index": 87
+          },
+          {
+            "text": "It",
+            "confidence": 0.9999908209686689,
+            "start_index": 106
+          },
+          {
+            "text": " contains",
+            "confidence": 0.9999988079084972,
+            "start_index": 108
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999997615814777,
+            "start_index": 117
+          },
+          {
+            "text": " title,",
+            "confidence": 0.9999971049261259,
+            "start_index": 119
+          },
+          {
+            "text": " paragraphs,",
+            "confidence": 0.9999968111620103,
+            "start_index": 126
+          },
+          {
+            "text": " a",
+            "confidence": 0.999993205116773,
+            "start_index": 138
+          },
+          {
+            "text": " list,",
+            "confidence": 0.9999998013178941,
+            "start_index": 140
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999991655356624,
+            "start_index": 146
+          },
+          {
+            "text": " table,",
+            "confidence": 0.9999932562094359,
+            "start_index": 148
+          },
+          {
+            "text": " and",
+            "confidence": 0.9999992847447459,
+            "start_index": 155
+          },
+          {
+            "text": " an",
+            "confidence": 0.9999986886995842,
+            "start_index": 159
+          },
+          {
+            "text": " image",
+            "confidence": 0.9999965429424904,
+            "start_index": 162
+          },
+          {
+            "text": " with",
+            "confidence": 0.9999994039539004,
+            "start_index": 168
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999994039539004,
+            "start_index": 173
+          },
+          {
+            "text": " caption.",
+            "confidence": 0.9999976820486239,
+            "start_index": 175
+          },
+          {
+            "text": "The",
+            "confidence": 0.9999997615814777,
+            "start_index": 186
+          },
+          {
+            "text": " document",
+            "confidence": 0.9999990463265931,
+            "start_index": 189
+          },
+          {
+            "text": " intentionally",
+            "confidence": 0.9999928474936721,
+            "start_index": 198
+          },
+          {
+            "text": " has",
+            "confidence": 0.9999997615814777,
+            "start_index": 212
+          },
+          {
+            "text": " two",
+            "confidence": 0.9999693641511719,
+            "start_index": 216
+          },
+          {
+            "text": " pages",
+            "confidence": 0.9999963045256735,
+            "start_index": 220
+          },
+          {
+            "text": " and",
+            "confidence": 0.9999998807907247,
+            "start_index": 226
+          },
+          {
+            "text": " headers",
+            "confidence": 0.9999890328655274,
+            "start_index": 230
+          },
+          {
+            "text": " and",
+            "confidence": 0.9999996423722521,
+            "start_index": 238
+          },
+          {
+            "text": " footers",
+            "confidence": 0.9992655191869784,
+            "start_index": 242
+          },
+          {
+            "text": " on",
+            "confidence": 0.9999997615814777,
+            "start_index": 250
+          },
+          {
+            "text": " both",
+            "confidence": 1.0,
+            "start_index": 253
+          },
+          {
+            "text": " pages.",
+            "confidence": 0.9999983481026221,
+            "start_index": 258
+          },
+          {
+            "text": "##",
+            "confidence": 0.8806968964749823,
+            "start_index": 267
+          },
+          {
+            "text": " Key",
+            "confidence": 0.999997854237364,
+            "start_index": 269
+          },
+          {
+            "text": " Findings",
+            "confidence": 0.9999990463265931,
+            "start_index": 273
+          },
+          {
+            "text": "-",
+            "confidence": 0.9999022579399389,
+            "start_index": 284
+          },
+          {
+            "text": " Revenue",
+            "confidence": 0.9996172463142965,
+            "start_index": 285
+          },
+          {
+            "text": " increased",
+            "confidence": 0.9999984502816872,
+            "start_index": 293
+          },
+          {
+            "text": " by",
+            "confidence": 1.0,
+            "start_index": 303
+          },
+          {
+            "text": " 12",
+            "confidence": 0.9999992847448974,
+            "start_index": 306
+          },
+          {
+            "text": " percent.",
+            "confidence": 0.9999971257412629,
+            "start_index": 309
+          },
+          {
+            "text": "\n",
+            "confidence": 0.9999922514562126,
+            "start_index": 318
+          },
+          {
+            "text": "-",
+            "confidence": 0.9999965429424904,
+            "start_index": 319
+          },
+          {
+            "text": " Customer",
+            "confidence": 0.9999988079084972,
+            "start_index": 320
+          },
+          {
+            "text": " retention",
+            "confidence": 0.999995112442896,
+            "start_index": 329
+          },
+          {
+            "text": " reached",
+            "confidence": 0.9999990463265931,
+            "start_index": 339
+          },
+          {
+            "text": " 94",
+            "confidence": 0.9999984105458881,
+            "start_index": 347
+          },
+          {
+            "text": " percent.",
+            "confidence": 0.999997999942509,
+            "start_index": 350
+          },
+          {
+            "text": "\n",
+            "confidence": 0.9999886752461923,
+            "start_index": 359
+          },
+          {
+            "text": "-",
+            "confidence": 0.9999980926550052,
+            "start_index": 360
+          },
+          {
+            "text": " Operating",
+            "confidence": 0.9999895096921129,
+            "start_index": 361
+          },
+          {
+            "text": " costs",
+            "confidence": 0.9999984502816872,
+            "start_index": 371
+          },
+          {
+            "text": " decreased",
+            "confidence": 0.9999996423722521,
+            "start_index": 377
+          },
+          {
+            "text": " by",
+            "confidence": 0.9999996423722521,
+            "start_index": 387
+          },
+          {
+            "text": " 5",
+            "confidence": 0.9999999403953606,
+            "start_index": 390
+          },
+          {
+            "text": " percent.",
+            "confidence": 0.9999986357201234,
+            "start_index": 392
+          },
+          {
+            "text": "Figure",
+            "confidence": 0.9999998807907247,
+            "start_index": 483
+          },
+          {
+            "text": " 1:",
+            "confidence": 0.999999006591263,
+            "start_index": 489
+          },
+          {
+            "text": " Sample",
+            "confidence": 0.9999985694905718,
+            "start_index": 492
+          },
+          {
+            "text": " geometric",
+            "confidence": 0.999961735281401,
+            "start_index": 499
+          },
+          {
+            "text": " illustration.",
+            "confidence": 0.9999953764042717,
+            "start_index": 509
+          }
+        ],
+        "average_page_confidence_score": 0.9976358170050538,
+        "minimum_page_confidence_score": 0.8806968964749823
+      },
+      "blocks": [
+        {
+          "top_left_x": 90,
+          "top_left_y": 39,
+          "bottom_right_x": 280,
+          "bottom_right_y": 56,
+          "content": "Test Document Header - Page 1",
+          "confidence_scores": null,
+          "type": "header"
+        },
+        {
+          "top_left_x": 90,
+          "top_left_y": 91,
+          "bottom_right_x": 438,
+          "bottom_right_y": 124,
+          "content": "# Quarterly Report Q4 2026",
+          "confidence_scores": null,
+          "type": "title"
+        },
+        {
+          "top_left_x": 88,
+          "top_left_y": 155,
+          "bottom_right_x": 570,
+          "bottom_right_y": 172,
+          "content": "This is a sample document for testing OCR serialization and deserialization.",
+          "confidence_scores": null,
+          "type": "text"
+        },
+        {
+          "top_left_x": 88,
+          "top_left_y": 177,
+          "bottom_right_x": 553,
+          "bottom_right_y": 195,
+          "content": "It contains a title, paragraphs, a list, a table, and an image with a caption.",
+          "confidence_scores": null,
+          "type": "text"
+        },
+        {
+          "top_left_x": 88,
+          "top_left_y": 200,
+          "bottom_right_x": 614,
+          "bottom_right_y": 219,
+          "content": "The document intentionally has two pages and headers and footers on both pages.",
+          "confidence_scores": null,
+          "type": "text"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 236,
+          "bottom_right_x": 192,
+          "bottom_right_y": 256,
+          "content": "## Key Findings",
+          "confidence_scores": null,
+          "type": "title"
+        },
+        {
+          "top_left_x": 107,
+          "top_left_y": 260,
+          "bottom_right_x": 375,
+          "bottom_right_y": 324,
+          "content": "- Revenue increased by 12 percent.\n- Customer retention reached 94 percent.\n- Operating costs decreased by 5 percent.",
+          "confidence_scores": null,
+          "type": "list"
+        },
+        {
+          "top_left_x": 90,
+          "top_left_y": 361,
+          "bottom_right_x": 561,
+          "bottom_right_y": 480,
+          "content": "<table><tr><th>Metric</th><th>Value</th></tr><tr><td>Revenue</td><td>$1,200,000</td></tr><tr><td>Profit</td><td>$240,000</td></tr><tr><td>Customers</td><td>1,500</td></tr></table>",
+          "confidence_scores": null,
+          "type": "table",
+          "table_id": "tbl-0.html"
+        },
+        {
+          "top_left_x": 99,
+          "top_left_y": 560,
+          "bottom_right_x": 242,
+          "bottom_right_y": 706,
+          "content": "![img-0.jpeg](img-0.jpeg)",
+          "confidence_scores": null,
+          "type": "image",
+          "image_id": "img-0.jpeg"
+        },
+        {
+          "top_left_x": 261,
+          "top_left_y": 584,
+          "bottom_right_x": 468,
+          "bottom_right_y": 682,
+          "content": "![img-1.jpeg](img-1.jpeg)",
+          "confidence_scores": null,
+          "type": "image",
+          "image_id": "img-1.jpeg"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 724,
+          "bottom_right_x": 296,
+          "bottom_right_y": 740,
+          "content": "Figure 1: Sample geometric illustration.",
+          "confidence_scores": null,
+          "type": "caption"
+        },
+        {
+          "top_left_x": 90,
+          "top_left_y": 963,
+          "bottom_right_x": 274,
+          "bottom_right_y": 980,
+          "content": "Test Document Footer - Page 1",
+          "confidence_scores": null,
+          "type": "footer"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "markdown": "## Appendix and Notes\n\nThis is the second page of the OCR test fixture.\n\nIt includes a small table and a numbered list.\n\n1. First numbered item.\n2. Second numbered item.\n3. Third numbered item.\n\n[tbl-1.html](tbl-1.html)",
+      "images": [],
+      "tables": [
+        {
+          "id": "tbl-1.html",
+          "content": "<table><thead><tr><th>Item</th><th>Status</th></tr></thead><tr><td>Header extraction</td><td>Enabled</td></tr><tr><td>Footer extraction</td><td>Enabled</td></tr></table>",
+          "format": "html",
+          "word_confidence_scores": [
+            {
+              "text": "Item",
+              "confidence": 0.9938424016183466,
+              "start_index": 22
+            },
+            {
+              "text": "Status",
+              "confidence": 0.9938424016183466,
+              "start_index": 35
+            },
+            {
+              "text": "Header",
+              "confidence": 0.9938424016183466,
+              "start_index": 67
+            },
+            {
+              "text": " extraction",
+              "confidence": 0.9997735233892829,
+              "start_index": 73
+            },
+            {
+              "text": "Enabled",
+              "confidence": 0.9997735233892829,
+              "start_index": 93
+            },
+            {
+              "text": "Footer",
+              "confidence": 0.9997735233892829,
+              "start_index": 118
+            },
+            {
+              "text": " extraction",
+              "confidence": 0.9999960237332671,
+              "start_index": 124
+            },
+            {
+              "text": "Enabled",
+              "confidence": 0.9999960237332671,
+              "start_index": 144
+            }
+          ]
+        }
+      ],
+      "hyperlinks": [],
+      "header": "Test Document Header - Page 2",
+      "footer": "Test Document Footer - Page 2",
+      "dimensions": {
+        "dpi": 93,
+        "height": 1023,
+        "width": 791
+      },
+      "confidence_scores": {
+        "word_confidence_scores": [
+          {
+            "text": "##",
+            "confidence": 0.9999599472811979,
+            "start_index": 0
+          },
+          {
+            "text": " Appendix",
+            "confidence": 0.9989281472378333,
+            "start_index": 2
+          },
+          {
+            "text": " and",
+            "confidence": 0.9999997615814777,
+            "start_index": 11
+          },
+          {
+            "text": " Notes",
+            "confidence": 0.999998927117538,
+            "start_index": 15
+          },
+          {
+            "text": "This",
+            "confidence": 0.9999982118638471,
+            "start_index": 23
+          },
+          {
+            "text": " is",
+            "confidence": 0.9999984502816872,
+            "start_index": 27
+          },
+          {
+            "text": " the",
+            "confidence": 0.9999994039539004,
+            "start_index": 30
+          },
+          {
+            "text": " second",
+            "confidence": 0.9999996423722521,
+            "start_index": 34
+          },
+          {
+            "text": " page",
+            "confidence": 0.9999995231630692,
+            "start_index": 41
+          },
+          {
+            "text": " of",
+            "confidence": 0.9999998807907247,
+            "start_index": 46
+          },
+          {
+            "text": " the",
+            "confidence": 0.9999998807907247,
+            "start_index": 49
+          },
+          {
+            "text": " OCR",
+            "confidence": 0.9999756818971167,
+            "start_index": 53
+          },
+          {
+            "text": " test",
+            "confidence": 0.9999954700677164,
+            "start_index": 57
+          },
+          {
+            "text": " fixture.",
+            "confidence": 0.9999653780294236,
+            "start_index": 62
+          },
+          {
+            "text": "It",
+            "confidence": 0.9999922514562126,
+            "start_index": 73
+          },
+          {
+            "text": " includes",
+            "confidence": 0.9999998807907247,
+            "start_index": 75
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999997615814777,
+            "start_index": 84
+          },
+          {
+            "text": " small",
+            "confidence": 0.9999953508594287,
+            "start_index": 86
+          },
+          {
+            "text": " table",
+            "confidence": 0.9999927282861518,
+            "start_index": 92
+          },
+          {
+            "text": " and",
+            "confidence": 0.9999961853172863,
+            "start_index": 98
+          },
+          {
+            "text": " a",
+            "confidence": 0.9999948740268748,
+            "start_index": 102
+          },
+          {
+            "text": " numbered",
+            "confidence": 0.9999858142961154,
+            "start_index": 104
+          },
+          {
+            "text": " list.",
+            "confidence": 0.9999984502839135,
+            "start_index": 113
+          },
+          {
+            "text": "1.",
+            "confidence": 0.9999983906775913,
+            "start_index": 121
+          },
+          {
+            "text": " First",
+            "confidence": 0.9986472572794843,
+            "start_index": 123
+          },
+          {
+            "text": " numbered",
+            "confidence": 0.999995112442896,
+            "start_index": 129
+          },
+          {
+            "text": " item.",
+            "confidence": 0.9999942581915487,
+            "start_index": 138
+          },
+          {
+            "text": "\n",
+            "confidence": 0.9999673377228697,
+            "start_index": 144
+          },
+          {
+            "text": "2.",
+            "confidence": 0.9999932647432971,
+            "start_index": 145
+          },
+          {
+            "text": " Second",
+            "confidence": 0.9999992847447459,
+            "start_index": 147
+          },
+          {
+            "text": " numbered",
+            "confidence": 0.9999985694905718,
+            "start_index": 154
+          },
+          {
+            "text": " item.",
+            "confidence": 0.9999983708137903,
+            "start_index": 163
+          },
+          {
+            "text": "\n",
+            "confidence": 0.9999914170043662,
+            "start_index": 169
+          },
+          {
+            "text": "3.",
+            "confidence": 1.0,
+            "start_index": 170
+          },
+          {
+            "text": " Third",
+            "confidence": 0.9999805692637573,
+            "start_index": 172
+          },
+          {
+            "text": " numbered",
+            "confidence": 0.9999960661089133,
+            "start_index": 178
+          },
+          {
+            "text": " item.",
+            "confidence": 0.9999995628994667,
+            "start_index": 187
+          }
+        ],
+        "average_page_confidence_score": 0.9995149530488758,
+        "minimum_page_confidence_score": 0.9938424016183466
+      },
+      "blocks": [
+        {
+          "top_left_x": 89,
+          "top_left_y": 39,
+          "bottom_right_x": 283,
+          "bottom_right_y": 57,
+          "content": "Test Document Header - Page 2",
+          "confidence_scores": null,
+          "type": "header"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 97,
+          "bottom_right_x": 298,
+          "bottom_right_y": 123,
+          "content": "## Appendix and Notes",
+          "confidence_scores": null,
+          "type": "title"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 154,
+          "bottom_right_x": 394,
+          "bottom_right_y": 173,
+          "content": "This is the second page of the OCR test fixture.",
+          "confidence_scores": null,
+          "type": "text"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 177,
+          "bottom_right_x": 377,
+          "bottom_right_y": 196,
+          "content": "It includes a small table and a numbered list.",
+          "confidence_scores": null,
+          "type": "text"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 200,
+          "bottom_right_x": 264,
+          "bottom_right_y": 265,
+          "content": "1. First numbered item.\n2. Second numbered item.\n3. Third numbered item.",
+          "confidence_scores": null,
+          "type": "list"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 307,
+          "bottom_right_x": 580,
+          "bottom_right_y": 395,
+          "content": "<table><thead><tr><th>Item</th><th>Status</th></tr></thead><tr><td>Header extraction</td><td>Enabled</td></tr><tr><td>Footer extraction</td><td>Enabled</td></tr></table>",
+          "confidence_scores": null,
+          "type": "table",
+          "table_id": "tbl-1.html"
+        },
+        {
+          "top_left_x": 89,
+          "top_left_y": 962,
+          "bottom_right_x": 278,
+          "bottom_right_y": 981,
+          "content": "Test Document Footer - Page 2",
+          "confidence_scores": null,
+          "type": "footer"
+        }
+      ]
+    }
+  ],
+  "model": "mistral-ocr-latest",
+  "document_annotation": null,
+  "usage_info": {
+    "pages_processed": 2,
+    "doc_size_bytes": 6555
+  }
+}

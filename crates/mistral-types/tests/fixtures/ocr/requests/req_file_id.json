@@ -1,0 +1,11 @@
+{
+  "document": {
+    "type": "file",
+    "file_id": "ad8148f8-2cd7-4684-8311-15f3c3620289"
+  },
+  "model": "mistral-ocr-3",
+  "include_blocks": true,
+  "include_image_base64": false,
+  "extract_header": true,
+  "extract_footer": true
+}

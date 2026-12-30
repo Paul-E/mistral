@@ -1,0 +1,40 @@
+{
+  "pages": [
+    {
+      "index": 0,
+      "markdown": "![img-0.jpeg](img-0.jpeg)\n\nSAMPLE IMAGE",
+      "images": [
+        {
+          "id": "img-0.jpeg",
+          "top_left_x": 7,
+          "top_left_y": 6,
+          "bottom_right_x": 190,
+          "bottom_right_y": 192,
+          "image_base64": null,
+          "image_annotation": null
+        }
+      ],
+      "tables": [],
+      "hyperlinks": [],
+      "header": null,
+      "footer": null,
+      "dimensions": {
+        "dpi": 200,
+        "height": 200,
+        "width": 500
+      },
+      "confidence_scores": {
+        "word_confidence_scores": [],
+        "average_page_confidence_score": 0.8075158785888651,
+        "minimum_page_confidence_score": 0.14334182423995268
+      },
+      "blocks": []
+    }
+  ],
+  "model": "mistral-ocr-2512",
+  "document_annotation": null,
+  "usage_info": {
+    "pages_processed": 1,
+    "doc_size_bytes": 2445
+  }
+}
