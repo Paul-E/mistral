@@ -1,3 +1,4 @@
+mod input;
 mod ocr;
 
 use ocr::Ocr;
@@ -10,7 +11,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
         .with_max_level(tracing::Level::DEBUG)
         .with_writer(std::io::stderr)
         .init();
-    let key = var("MISTRAL_API_KEY")?;
+    let key =
+        var("MISTRAL_API_KEY").inspect_err(|err| tracing::error!(?err, "error loading API key"))?;
     let ocr = Ocr::new(&key)?;
     let service = ocr.serve(stdio()).await?;
     service.waiting().await?;

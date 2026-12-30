@@ -1,5 +1,6 @@
+use crate::input::OcrToolRequest;
 use anyhow::Result;
-use mistral_types::ocr::{OcrRequest, OcrResponse};
+use mistral_types::ocr::OcrResponse;
 use reqwest::{
     Client,
     header::{AUTHORIZATION, HeaderMap, HeaderValue},
@@ -34,27 +35,24 @@ impl Ocr {
     }
     #[tool(
         name = "ocr_document",
-        description = "Apply OCR to a document or image",
+        description = "Apply OCR to a document or image. The document can be a public URL, a Mistral file_id, or a local file path readable by the server.",
         annotations(read_only_hint = true)
     )]
     pub async fn ocr_document(
         &self,
-        Parameters(request): Parameters<OcrRequest>,
+        Parameters(request): Parameters<OcrToolRequest>,
     ) -> Result<CallToolResult, ErrorData> {
-        let res = self
-            .client
-            .post(OCR_ENDPOINT)
-            .json(&request)
-            .send()
-            .await
-            .map_err(|err| transport_error(OCR_ENDPOINT, &err))?;
+        let request = request.into_ocr_request().await?;
+        let res = match self.client.post(OCR_ENDPOINT).json(&request).send().await {
+            Ok(res) => res,
+            Err(err) => return Ok(transport_error(OCR_ENDPOINT, &err)),
+        };
         if !res.status().is_success() {
             let status = res.status();
             let body = res.text().await.unwrap_or_default();
-            return Err(ErrorData::internal_error(
-                format!("Mistral OCR API returned {status}: {body}"),
-                None,
-            ));
+            return Ok(CallToolResult::error(vec![ContentBlock::text(format!(
+                "Mistral OCR API returned {status}: {body}"
+            ))]));
         }
         let ocr_response: OcrResponse = res
             .json()
@@ -69,7 +67,7 @@ impl Ocr {
 ///
 /// Classifies the `reqwest::Error` so the client can tell a timeout or connection failure apart
 /// from a malformed request, and includes the full source chain for actionable diagnostics.
-fn transport_error(endpoint: &str, err: &reqwest::Error) -> ErrorData {
+fn transport_error(endpoint: &str, err: &reqwest::Error) -> CallToolResult {
     let kind = if err.is_timeout() {
         "request timed out"
     } else if err.is_connect() {
@@ -94,7 +92,7 @@ fn transport_error(endpoint: &str, err: &reqwest::Error) -> ErrorData {
     }
 
     tracing::error!(endpoint, kind, error = %err, "OCR request failed");
-    ErrorData::internal_error(message, None)
+    CallToolResult::error(vec![ContentBlock::text(message)])
 }
 
 #[tool_handler]
